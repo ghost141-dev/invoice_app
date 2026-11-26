@@ -16,4 +16,3 @@ Open `index.html` through any web host (GitHub Pages, Netlify, etc.).
 - `index.html` the whole app
 - `lib/` PDF and Word libraries and fonts (bundled so it works offline)
 - `icons/`, `manifest.webmanifest`, `sw.js` app icon, install info and offline support
-
